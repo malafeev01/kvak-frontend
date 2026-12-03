@@ -15,7 +15,8 @@ const plural = (n, one, few, many) => {
   if (b === 1) return one;
   return many;
 };
-const days = (n) => plural(Math.round(n), "день", "дня", "дней");
+// a fraction takes the genitive singular: "6,4 дня"
+const days = (n) => (Number.isInteger(n) ? plural(n, "день", "дня", "дней") : "дня");
 const vacancies = (n) => plural(n, "вакансия", "вакансии", "вакансий");
 
 /* ---------------- Telegram links ---------------- */
@@ -240,7 +241,8 @@ function renderLifetime(lt) {
   box.addEventListener("pointerleave", () => box.classList.remove("dim"));
 
   const med = lt.median_days.toLocaleString("ru-RU");
-  $("#life-sub").textContent = `По ${fmt.format(lt.sample)} закрытым вакансиям за последние 4 месяца`;
+  $("#life-sub").textContent = `По ${fmt.format(lt.sample)} закрытым вакансиям за последние 4 месяца` +
+    (lt.sample < 30 ? " — пока мало, цифры будут уточняться" : "");
   const insight = $("#life-insight");
   insight.hidden = false;
   insight.innerHTML = `Половина вакансий закрывается за <b>${med} ${days(lt.median_days)}</b>, ` +
