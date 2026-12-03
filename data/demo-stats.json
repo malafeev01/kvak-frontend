@@ -1,0 +1,889 @@
+{
+ "generated_at": "2026-12-03T14:40:00",
+ "timezone": "Asia/Nicosia",
+ "last_scan_at": "2026-12-03T12:29:00+00:00",
+ "scan_interval_minutes": 30,
+ "totals": {
+  "open": 272,
+  "companies": 24,
+  "companies_hiring": 24,
+  "new_today": 3,
+  "new_7d": 108,
+  "new_30d": 412,
+  "closed_7d": 107,
+  "remote_share": 25.0
+ },
+ "daily": [
+  {
+   "day": "2026-11-04",
+   "new": 13,
+   "closed": 9
+  },
+  {
+   "day": "2026-11-05",
+   "new": 15,
+   "closed": 7
+  },
+  {
+   "day": "2026-11-06",
+   "new": 31,
+   "closed": 10
+  },
+  {
+   "day": "2026-11-07",
+   "new": 5,
+   "closed": 12
+  },
+  {
+   "day": "2026-11-08",
+   "new": 1,
+   "closed": 13
+  },
+  {
+   "day": "2026-11-09",
+   "new": 8,
+   "closed": 15
+  },
+  {
+   "day": "2026-11-10",
+   "new": 23,
+   "closed": 13
+  },
+  {
+   "day": "2026-11-11",
+   "new": 11,
+   "closed": 16
+  },
+  {
+   "day": "2026-11-12",
+   "new": 14,
+   "closed": 7
+  },
+  {
+   "day": "2026-11-13",
+   "new": 36,
+   "closed": 13
+  },
+  {
+   "day": "2026-11-14",
+   "new": 0,
+   "closed": 14
+  },
+  {
+   "day": "2026-11-15",
+   "new": 2,
+   "closed": 10
+  },
+  {
+   "day": "2026-11-16",
+   "new": 12,
+   "closed": 13
+  },
+  {
+   "day": "2026-11-17",
+   "new": 9,
+   "closed": 15
+  },
+  {
+   "day": "2026-11-18",
+   "new": 14,
+   "closed": 15
+  },
+  {
+   "day": "2026-11-19",
+   "new": 13,
+   "closed": 12
+  },
+  {
+   "day": "2026-11-20",
+   "new": 36,
+   "closed": 15
+  },
+  {
+   "day": "2026-11-21",
+   "new": 5,
+   "closed": 19
+  },
+  {
+   "day": "2026-11-22",
+   "new": 3,
+   "closed": 13
+  },
+  {
+   "day": "2026-11-23",
+   "new": 16,
+   "closed": 10
+  },
+  {
+   "day": "2026-11-24",
+   "new": 14,
+   "closed": 18
+  },
+  {
+   "day": "2026-11-25",
+   "new": 10,
+   "closed": 12
+  },
+  {
+   "day": "2026-11-26",
+   "new": 19,
+   "closed": 15
+  },
+  {
+   "day": "2026-11-27",
+   "new": 31,
+   "closed": 15
+  },
+  {
+   "day": "2026-11-28",
+   "new": 6,
+   "closed": 16
+  },
+  {
+   "day": "2026-11-29",
+   "new": 0,
+   "closed": 20
+  },
+  {
+   "day": "2026-11-30",
+   "new": 16,
+   "closed": 15
+  },
+  {
+   "day": "2026-12-01",
+   "new": 16,
+   "closed": 11
+  },
+  {
+   "day": "2026-12-02",
+   "new": 27,
+   "closed": 10
+  },
+  {
+   "day": "2026-12-03",
+   "new": 3,
+   "closed": 14
+  }
+ ],
+ "heatmap": {
+  "days": 90,
+  "total": 894,
+  "cells": [
+   [
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    3,
+    6,
+    10,
+    6,
+    20,
+    15,
+    9,
+    10,
+    12,
+    10,
+    4,
+    5,
+    3,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    3,
+    8,
+    12,
+    16,
+    18,
+    12,
+    16,
+    10,
+    12,
+    3,
+    7,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    3,
+    8,
+    7,
+    10,
+    15,
+    14,
+    10,
+    15,
+    12,
+    13,
+    9,
+    2,
+    4,
+    1,
+    3,
+    1,
+    3,
+    0
+   ],
+   [
+    0,
+    2,
+    0,
+    0,
+    0,
+    2,
+    2,
+    3,
+    6,
+    10,
+    10,
+    10,
+    12,
+    8,
+    12,
+    11,
+    11,
+    10,
+    5,
+    8,
+    1,
+    0,
+    2,
+    0
+   ],
+   [
+    5,
+    3,
+    0,
+    0,
+    0,
+    1,
+    4,
+    9,
+    24,
+    22,
+    32,
+    28,
+    29,
+    26,
+    34,
+    24,
+    23,
+    12,
+    8,
+    6,
+    7,
+    4,
+    4,
+    3
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    2,
+    6,
+    5,
+    5,
+    6,
+    3,
+    4,
+    3,
+    8,
+    2,
+    2,
+    0,
+    0,
+    2,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    3,
+    2,
+    3,
+    4,
+    1,
+    1,
+    3,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ]
+ },
+ "lifetime": {
+  "sample": 720,
+  "median_days": 11.4,
+  "p25_days": 7.7,
+  "p75_days": 17.8,
+  "closed_within_7d": 20.3,
+  "closed_within_14d": 60.1,
+  "buckets": [
+   {
+    "label": "< 3 дней",
+    "count": 17
+   },
+   {
+    "label": "3–7",
+    "count": 129
+   },
+   {
+    "label": "7–14",
+    "count": 287
+   },
+   {
+    "label": "14–30",
+    "count": 234
+   },
+   {
+    "label": "30–60",
+    "count": 52
+   },
+   {
+    "label": "60+",
+    "count": 1
+   }
+  ]
+ },
+ "roles": [
+  {
+   "key": "backend",
+   "label": "Backend",
+   "count": 46,
+   "share": 16.9
+  },
+  {
+   "key": "data",
+   "label": "Data / ML",
+   "count": 32,
+   "share": 11.8
+  },
+  {
+   "key": "gamedev",
+   "label": "Gamedev",
+   "count": 27,
+   "share": 9.9
+  },
+  {
+   "key": "frontend",
+   "label": "Frontend",
+   "count": 22,
+   "share": 8.1
+  },
+  {
+   "key": "qa",
+   "label": "QA и тестирование",
+   "count": 19,
+   "share": 7.0
+  },
+  {
+   "key": "devops",
+   "label": "DevOps / SRE",
+   "count": 17,
+   "share": 6.2
+  },
+  {
+   "key": "dev",
+   "label": "Разработка (другое)",
+   "count": 16,
+   "share": 5.9
+  },
+  {
+   "key": "mobile",
+   "label": "Mobile",
+   "count": 14,
+   "share": 5.1
+  },
+  {
+   "key": "analyst",
+   "label": "Аналитика",
+   "count": 14,
+   "share": 5.1
+  },
+  {
+   "key": "product",
+   "label": "Продукт и проекты",
+   "count": 12,
+   "share": 4.4
+  },
+  {
+   "key": "sales",
+   "label": "Продажи и BD",
+   "count": 12,
+   "share": 4.4
+  },
+  {
+   "key": "design",
+   "label": "Дизайн",
+   "count": 11,
+   "share": 4.0
+  },
+  {
+   "key": "finance",
+   "label": "Финансы, риски, legal",
+   "count": 6,
+   "share": 2.2
+  },
+  {
+   "key": "hr",
+   "label": "HR и рекрутинг",
+   "count": 6,
+   "share": 2.2
+  },
+  {
+   "key": "marketing",
+   "label": "Маркетинг",
+   "count": 5,
+   "share": 1.8
+  },
+  {
+   "key": "support",
+   "label": "Поддержка",
+   "count": 5,
+   "share": 1.8
+  },
+  {
+   "key": "fullstack",
+   "label": "Fullstack",
+   "count": 4,
+   "share": 1.5
+  },
+  {
+   "key": "security",
+   "label": "Безопасность",
+   "count": 4,
+   "share": 1.5
+  }
+ ],
+ "seniority": [
+  {
+   "key": "intern",
+   "label": "Стажировка",
+   "count": 1,
+   "share": 0.4
+  },
+  {
+   "key": "junior",
+   "label": "Junior",
+   "count": 3,
+   "share": 1.1
+  },
+  {
+   "key": "middle",
+   "label": "Middle",
+   "count": 2,
+   "share": 0.7
+  },
+  {
+   "key": "senior",
+   "label": "Senior",
+   "count": 44,
+   "share": 16.2
+  },
+  {
+   "key": "lead",
+   "label": "Lead и выше",
+   "count": 3,
+   "share": 1.1
+  },
+  {
+   "key": "unspecified",
+   "label": "Не указан",
+   "count": 219,
+   "share": 80.5
+  }
+ ],
+ "work_modes": [
+  {
+   "key": "remote",
+   "label": "Удалённо",
+   "count": 68,
+   "share": 25.0
+  },
+  {
+   "key": "hybrid",
+   "label": "Гибрид",
+   "count": 53,
+   "share": 19.5
+  },
+  {
+   "key": "onsite",
+   "label": "Офис",
+   "count": 151,
+   "share": 55.5
+  }
+ ],
+ "cities": [
+  {
+   "key": "limassol",
+   "label": "Лимасол",
+   "count": 154,
+   "share": 56.6
+  },
+  {
+   "key": "remote",
+   "label": "Удалённо",
+   "count": 68,
+   "share": 25.0
+  },
+  {
+   "key": "nicosia",
+   "label": "Никосия",
+   "count": 24,
+   "share": 8.8
+  },
+  {
+   "key": "paphos",
+   "label": "Пафос",
+   "count": 10,
+   "share": 3.7
+  },
+  {
+   "key": "cyprus",
+   "label": "Кипр, город не указан",
+   "count": 10,
+   "share": 3.7
+  },
+  {
+   "key": "larnaca",
+   "label": "Ларнака",
+   "count": 6,
+   "share": 2.2
+  }
+ ],
+ "tech": [
+  {
+   "name": "SQL",
+   "count": 164,
+   "share": 60.3
+  },
+  {
+   "name": "Python",
+   "count": 104,
+   "share": 38.2
+  },
+  {
+   "name": "Docker",
+   "count": 98,
+   "share": 36.0
+  },
+  {
+   "name": "AWS",
+   "count": 97,
+   "share": 35.7
+  },
+  {
+   "name": "Kubernetes",
+   "count": 94,
+   "share": 34.6
+  },
+  {
+   "name": "C# / .NET",
+   "count": 63,
+   "share": 23.2
+  },
+  {
+   "name": "Kafka",
+   "count": 58,
+   "share": 21.3
+  },
+  {
+   "name": "JavaScript",
+   "count": 53,
+   "share": 19.5
+  },
+  {
+   "name": "React",
+   "count": 47,
+   "share": 17.3
+  },
+  {
+   "name": "Unity",
+   "count": 46,
+   "share": 16.9
+  },
+  {
+   "name": "Java",
+   "count": 42,
+   "share": 15.4
+  },
+  {
+   "name": "Terraform",
+   "count": 41,
+   "share": 15.1
+  },
+  {
+   "name": "Figma",
+   "count": 38,
+   "share": 14.0
+  },
+  {
+   "name": "C++",
+   "count": 36,
+   "share": 13.2
+  },
+  {
+   "name": "Go",
+   "count": 35,
+   "share": 12.9
+  },
+  {
+   "name": "PHP",
+   "count": 34,
+   "share": 12.5
+  },
+  {
+   "name": "Swift",
+   "count": 33,
+   "share": 12.1
+  },
+  {
+   "name": "TypeScript",
+   "count": 33,
+   "share": 12.1
+  },
+  {
+   "name": "Node.js",
+   "count": 33,
+   "share": 12.1
+  },
+  {
+   "name": "Kotlin",
+   "count": 31,
+   "share": 11.4
+  }
+ ],
+ "companies": [
+  {
+   "name": "Exness",
+   "domain": "fintech",
+   "open": 46,
+   "new_7d": 20,
+   "new_30d": 62
+  },
+  {
+   "name": "Capital.com",
+   "domain": "fintech",
+   "open": 20,
+   "new_7d": 4,
+   "new_30d": 26
+  },
+  {
+   "name": "JetBrains",
+   "domain": "devtools",
+   "open": 20,
+   "new_7d": 6,
+   "new_30d": 29
+  },
+  {
+   "name": "XM",
+   "domain": "fintech",
+   "open": 19,
+   "new_7d": 6,
+   "new_30d": 35
+  },
+  {
+   "name": "Canonical",
+   "domain": "software",
+   "open": 15,
+   "new_7d": 7,
+   "new_30d": 17
+  },
+  {
+   "name": "Wargaming",
+   "domain": "gamedev",
+   "open": 15,
+   "new_7d": 4,
+   "new_30d": 23
+  },
+  {
+   "name": "BrainRocket",
+   "domain": "igaming",
+   "open": 13,
+   "new_7d": 9,
+   "new_30d": 25
+  },
+  {
+   "name": "Playrix",
+   "domain": "gamedev",
+   "open": 13,
+   "new_7d": 7,
+   "new_30d": 16
+  },
+  {
+   "name": "Libertex",
+   "domain": "fintech",
+   "open": 11,
+   "new_7d": 3,
+   "new_30d": 14
+  },
+  {
+   "name": "TradingView",
+   "domain": "fintech",
+   "open": 11,
+   "new_7d": 7,
+   "new_30d": 19
+  },
+  {
+   "name": "Fayara",
+   "domain": "outsource",
+   "open": 10,
+   "new_7d": 5,
+   "new_30d": 16
+  },
+  {
+   "name": "Pepperstone",
+   "domain": "fintech",
+   "open": 10,
+   "new_7d": 2,
+   "new_30d": 11
+  }
+ ],
+ "hot_companies": [
+  {
+   "name": "Exness",
+   "new_30d": 62
+  },
+  {
+   "name": "XM",
+   "new_30d": 35
+  },
+  {
+   "name": "JetBrains",
+   "new_30d": 29
+  },
+  {
+   "name": "Capital.com",
+   "new_30d": 26
+  },
+  {
+   "name": "BrainRocket",
+   "new_30d": 25
+  }
+ ],
+ "latest": [
+  {
+   "title": "Marketing Manager",
+   "company": "Kraken",
+   "location": "Limassol, CY",
+   "work_mode": "onsite",
+   "url": "https://example.com/jobs/591",
+   "first_seen_at": "2026-12-03T12:30:13.902660+00:00"
+  },
+  {
+   "title": "Frontend Engineer (React)",
+   "company": "TradingView",
+   "location": "Cyprus",
+   "work_mode": "hybrid",
+   "url": "https://example.com/jobs/891",
+   "first_seen_at": "2026-12-03T10:00:17.469817+00:00"
+  },
+  {
+   "title": "Unity Developer",
+   "company": "JetBrains",
+   "location": "Limassol, Limassol, Cyprus",
+   "work_mode": "hybrid",
+   "url": "https://example.com/jobs/820",
+   "first_seen_at": "2026-12-03T08:30:29.724532+00:00"
+  },
+  {
+   "title": "UX/UI Designer",
+   "company": "Fayara",
+   "location": "Limassol, Limassol, Cyprus",
+   "work_mode": "hybrid",
+   "url": "https://example.com/jobs/1116",
+   "first_seen_at": "2026-12-02T18:30:54.755590+00:00"
+  },
+  {
+   "title": "Frontend Engineer (React)",
+   "company": "BrainRocket",
+   "location": "Limassol, CY",
+   "work_mode": "onsite",
+   "url": "https://example.com/jobs/114",
+   "first_seen_at": "2026-12-02T17:30:51.282988+00:00"
+  },
+  {
+   "title": "Compliance Officer",
+   "company": "Exness",
+   "location": "Nicosia, Cyprus",
+   "work_mode": "onsite",
+   "url": "https://example.com/jobs/255",
+   "first_seen_at": "2026-12-02T14:00:01.229207+00:00"
+  },
+  {
+   "title": "Sales Manager",
+   "company": "Libertex",
+   "location": "Limassol, Limassol, Cyprus",
+   "work_mode": "hybrid",
+   "url": "https://example.com/jobs/1276",
+   "first_seen_at": "2026-12-02T13:30:37.347073+00:00"
+  },
+  {
+   "title": "Senior SRE",
+   "company": "Spotware",
+   "location": "Paphos, Cyprus",
+   "work_mode": "onsite",
+   "url": "https://example.com/jobs/1280",
+   "first_seen_at": "2026-12-02T13:30:13.645651+00:00"
+  },
+  {
+   "title": "Frontend Engineer (React)",
+   "company": "Amdocs",
+   "location": "Remote, Europe",
+   "work_mode": "remote",
+   "url": "https://example.com/jobs/126",
+   "first_seen_at": "2026-12-02T13:00:41.011657+00:00"
+  },
+  {
+   "title": "Product Manager",
+   "company": "BrainRocket",
+   "location": "Limassol, CY",
+   "work_mode": "onsite",
+   "url": "https://example.com/jobs/683",
+   "first_seen_at": "2026-12-02T13:00:12.594589+00:00"
+  }
+ ],
+ "demo": true
+}

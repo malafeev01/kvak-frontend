@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kvak — новые IT-вакансии Кипра в Telegram</title>
+  <meta name="description" content="Лягушка Kvak каждые полчаса обходит карьерные страницы IT-компаний Кипра и квакает в Telegram, когда появляется новая вакансия.">
+  <meta property="og:title" content="Kvak — новые IT-вакансии Кипра в Telegram">
+  <meta property="og:description" content="Вакансии прямо с карьерных страниц компаний. Кипр и удалёнка. Бесплатно.">
+  <meta name="theme-color" content="#0b1a13">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐸</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div class="pond" aria-hidden="true">
+    <span class="pad pad-1"></span><span class="pad pad-2"></span><span class="pad pad-3"></span>
+    <span class="pad pad-4"></span><span class="pad pad-5"></span>
+  </div>
+
+  <header class="topbar">
+    <a class="logo" href="#top"><span class="logo-mark">🐸</span> kvak</a>
+    <nav>
+      <a href="#how">Как это работает</a>
+      <a href="#pulse">Пульс рынка</a>
+      <a class="topbar-cta js-bot-link" href="#">Открыть бота</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow"><span class="live-dot"></span><span id="hero-status">Лягушка на посту</span></p>
+        <h1>Новые IT-вакансии Кипра.<br><span class="accent">Ква — и ты в курсе.</span></h1>
+        <p class="lead">
+          Kvak каждые полчаса обходит карьерные страницы <b class="js-companies">десятков</b> компаний
+          и присылает в Telegram только свежие вакансии на Кипре и на удалёнке. Без агрегаторов,
+          без спама и без «вакансия больше не актуальна».
+        </p>
+        <div class="cta-row">
+          <a class="cta js-bot-link" href="#">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.1 13 1.3 11.5c-1-.3-1.1-1 .2-1.5L20.6 2.7c.9-.3 1.6.2 1.3 1.6Z"/></svg>
+            Открыть бота в Telegram
+          </a>
+          <span class="cta-handle">или найди <b class="js-bot-handle">@bot</b></span>
+        </div>
+        <ul class="hero-facts">
+          <li><b>/start</b> — и дайджест приходит сам</li>
+          <li>Пиши <b>python limassol</b> — бот найдёт</li>
+          <li>Бесплатно, отписка — <b>/stop</b></li>
+        </ul>
+      </div>
+
+      <div class="hero-art">
+        <button class="frog" id="frog" type="button" aria-label="Квакнуть">
+          <span class="ripple r1"></span><span class="ripple r2"></span><span class="ripple r3"></span>
+          <svg viewBox="0 0 240 200" class="frog-svg" aria-hidden="true">
+            <ellipse cx="120" cy="178" rx="104" ry="18" class="frog-pad"/>
+            <path d="M120 176c-54 0-92-20-92-58 0-34 30-58 92-58s92 24 92 58c0 38-38 58-92 58Z" class="frog-body"/>
+            <ellipse cx="120" cy="140" rx="54" ry="30" class="frog-belly"/>
+            <g class="eye eye-l"><circle cx="78" cy="62" r="30" class="frog-body"/><circle cx="78" cy="60" r="20" class="eye-white"/><circle cx="82" cy="62" r="10" class="pupil"/><circle cx="85" cy="58" r="3.5" class="glint"/></g>
+            <g class="eye eye-r"><circle cx="162" cy="62" r="30" class="frog-body"/><circle cx="162" cy="60" r="20" class="eye-white"/><circle cx="166" cy="62" r="10" class="pupil"/><circle cx="169" cy="58" r="3.5" class="glint"/></g>
+            <path d="M88 116c16 14 48 14 64 0" class="mouth"/>
+            <circle cx="70" cy="114" r="9" class="cheek"/><circle cx="170" cy="114" r="9" class="cheek"/>
+          </svg>
+          <span class="bubble" id="bubble">Ква!</span>
+        </button>
+        <div class="notif" aria-hidden="true">
+          <div class="notif-head"><span>🐸 Kvak</span><time>сейчас</time></div>
+          <div class="notif-body" id="notif-body">
+            <b>Новые вакансии: 3</b>
+            <span>Senior Python Developer · Exness · Limassol</span>
+            <span>Frontend Engineer · JetBrains · Remote</span>
+            <span>QA Automation · Wargaming · Nicosia</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW -->
+    <section class="how" id="how">
+      <h2>Как это работает</h2>
+      <ol class="steps">
+        <li>
+          <span class="step-num">1</span>
+          <h3>Лягушка прыгает по кувшинкам</h3>
+          <p>Каждые <b class="js-interval">30</b> минут Kvak читает вакансии напрямую из ATS компаний: Greenhouse, Lever, Ashby, Workable и ещё семь, плюс собственные карьерные сайты.</p>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <h3>Отсеивает лишнее</h3>
+          <p>Остаются только вакансии на Кипре и удалёнка, на которую можно попасть отсюда. «Remote, USA only» не пройдёт.</p>
+        </li>
+        <li>
+          <span class="step-num">3</span>
+          <h3>Квакает в Telegram</h3>
+          <p>После каждого обхода приходит дайджест новых вакансий со ссылками. А в любой момент можно просто написать боту, что ищешь.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- STATS -->
+    <section class="pulse" id="pulse" aria-live="polite">
+      <div class="pulse-head">
+        <h2>Пульс пруда</h2>
+        <p class="pulse-sub" id="pulse-sub">Загружаем свежие данные…</p>
+      </div>
+
+      <div class="stats-error" id="stats-error" hidden>
+        <p>🐸 Лягушка не дотянулась до статистики. Бот при этом работает как обычно.</p>
+        <button type="button" class="ghost-btn" id="retry">Попробовать ещё раз</button>
+      </div>
+
+      <div class="stats" id="stats" data-state="loading">
+        <div class="kpis">
+          <article class="kpi"><span class="kpi-label">Открытых вакансий</span><b class="kpi-value" data-kpi="open">—</b><span class="kpi-note" data-note="open"></span></article>
+          <article class="kpi"><span class="kpi-label">Новых за 7 дней</span><b class="kpi-value" data-kpi="new_7d">—</b><span class="kpi-note" data-note="new_7d"></span></article>
+          <article class="kpi"><span class="kpi-label">Вакансия живёт</span><b class="kpi-value" data-kpi="lifetime">—</b><span class="kpi-note" data-note="lifetime"></span></article>
+          <article class="kpi"><span class="kpi-label">Удалённо</span><b class="kpi-value" data-kpi="remote">—</b><span class="kpi-note" data-note="remote"></span></article>
+        </div>
+
+        <article class="card card-wide">
+          <header class="card-head">
+            <div><h3>30 дней: пришло и ушло</h3><p class="card-sub" id="daily-sub"></p></div>
+            <ul class="legend"><li><i class="sw sw-new"></i>Новые</li><li><i class="sw sw-closed"></i>Закрытые</li></ul>
+          </header>
+          <div class="chart" id="daily-chart"></div>
+          <details class="as-table"><summary>Показать таблицей</summary><div id="daily-table"></div></details>
+        </article>
+
+        <div class="grid-2">
+          <article class="card">
+            <header class="card-head"><div><h3>Когда квакает чаще всего</h3><p class="card-sub" id="heat-sub"></p></div></header>
+            <div class="heatmap" id="heatmap"></div>
+            <div class="heat-scale"><span>реже</span><i></i><span>чаще</span></div>
+          </article>
+
+          <article class="card">
+            <header class="card-head"><div><h3>Сколько живёт вакансия</h3><p class="card-sub" id="life-sub"></p></div></header>
+            <div class="chart" id="life-chart"></div>
+            <p class="insight" id="life-insight"></p>
+          </article>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <header class="card-head"><div><h3>Кого ищут</h3><p class="card-sub">Открытые вакансии по направлению</p></div></header>
+            <div class="bars" id="roles"></div>
+          </article>
+          <article class="card">
+            <header class="card-head"><div><h3>Стек, который упоминают</h3><p class="card-sub">Доля открытых вакансий, где встречается технология</p></div></header>
+            <div class="chips" id="tech"></div>
+          </article>
+        </div>
+
+        <div class="grid-3">
+          <article class="card"><header class="card-head"><div><h3>Уровень</h3></div></header><div class="bars" id="seniority"></div></article>
+          <article class="card"><header class="card-head"><div><h3>Формат</h3></div></header><div class="bars" id="modes"></div></article>
+          <article class="card"><header class="card-head"><div><h3>Где</h3></div></header><div class="bars" id="cities"></div></article>
+        </div>
+
+        <div class="grid-2 grid-2-uneven">
+          <article class="card">
+            <header class="card-head"><div><h3>Кто нанимает</h3><p class="card-sub">Нажми на заголовок колонки, чтобы отсортировать</p></div></header>
+            <div class="table-wrap"><table class="companies" id="companies"></table></div>
+          </article>
+          <article class="card">
+            <header class="card-head"><div><h3>Свежий улов</h3><p class="card-sub">Последние новые вакансии</p></div></header>
+            <ul class="latest" id="latest"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final">
+      <h2>Хватит обновлять LinkedIn.</h2>
+      <p>Пусть лягушка следит за прудом, а ты занимайся своими делами.</p>
+      <a class="cta js-bot-link" href="#">🐸 Подписаться в Telegram</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>kvak.me · ribbit! new jobs on the pond</span>
+    <span id="footer-updated"></span>
+  </footer>
+
+  <div class="tooltip" id="tooltip" role="status" hidden></div>
+</body>
+</html>
