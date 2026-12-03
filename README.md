@@ -5,6 +5,22 @@ The kvak.me landing page: a link to the Telegram bot [@kvakcyprusbot](https://t.
 
 A static site with no build step and no dependencies: `index.html`, `styles.css`, `app.js`, `i18n.js`, `config.js`.
 
+- `privacy.html`: the privacy policy, Russian and English on one page (no JS modules). It is served at
+  `kvak.me/privacy`: `deploy.sh` uploads it under the key `privacy`. Locally open `/privacy.html`.
+- `og.png`: the 1200×630 link preview (Telegram, Threads, LinkedIn…); `favicon.svg`: the frog.
+- `brand/`: the frog (`frog.svg`), the bot avatar (`avatar.png`, 640×640, set in @BotFather → /setuserpic) and the
+  pages they are rendered from. Not deployed. To re-render after a change:
+
+  ```bash
+  CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+  "$CHROME" --headless=new --hide-scrollbars --force-device-scale-factor=1 --virtual-time-budget=5000 \
+    --window-size=1200,630 --screenshot="$PWD/og.png" "file://$PWD/brand/og.html"
+  "$CHROME" --headless=new --hide-scrollbars --force-device-scale-factor=1 \
+    --window-size=640,640 --screenshot="$PWD/brand/avatar.png" "file://$PWD/brand/avatar.html"
+  ```
+
+  The two pages embed a copy of `frog.svg`: paste it in again if the frog changes.
+
 ## Languages
 
 Russian for visitors whose browser language is `ru*`, English for everyone else. The RU/EN switch in the header

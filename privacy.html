@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kvak — конфиденциальность / Privacy</title>
+  <meta name="description" content="Какие данные хранит Kvak (kvak.me и @kvakcyprusbot), зачем и как их удалить. What data Kvak keeps, why, and how to delete it.">
+  <meta name="theme-color" content="#0b1a13">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script>
+    // same rule as i18n.js: ?lang=, then the saved choice, then the browser language (ru* -> ru, else en)
+    (function () {
+      var q = new URLSearchParams(location.search).get("lang"), s = null;
+      try { s = localStorage.getItem("kvak-lang"); } catch (e) {}
+      var b = ((navigator.languages && navigator.languages[0]) || navigator.language || "en").toLowerCase();
+      var l = q === "ru" || q === "en" ? q : s === "ru" || s === "en" ? s : b.indexOf("ru") === 0 ? "ru" : "en";
+      document.documentElement.lang = l;
+    })();
+  </script>
+  <style>
+    html[lang="ru"] [lang="en"], html[lang="en"] [lang="ru"] { display: none; }
+    .doc { max-width: 760px; padding-top: 24px; padding-bottom: 40px; }
+    .doc h1 { font-size: clamp(28px, 4vw, 40px); font-weight: 700; margin-bottom: 8px; }
+    .doc h2 { font-size: 20px; font-weight: 500; margin: 36px 0 10px; }
+    .doc p, .doc li { color: var(--text-2); }
+    .doc b { color: var(--text); }
+    .doc ul { padding-left: 20px; }
+    .doc li { margin: 6px 0; }
+    .doc a { color: var(--brand); }
+    .doc code { font-size: 14px; color: var(--text); background: rgba(139, 225, 91, .08); padding: 1px 6px; border-radius: 6px; }
+    .doc .updated { color: var(--text-3); font-size: 14px; margin: 0 0 28px; }
+    .doc .tldr { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; }
+    .doc .tldr p { margin: 0; color: var(--text); }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="/"><span class="logo-mark">🐸</span> kvak</a>
+    <nav>
+      <span class="lang-switch" role="group" aria-label="Language"><button type="button" data-lang="ru">RU</button><button type="button" data-lang="en">EN</button></span>
+      <a class="topbar-cta" href="https://t.me/kvakcyprusbot"><span lang="ru">Открыть бота</span><span lang="en">Open the bot</span></a>
+    </nav>
+  </header>
+
+  <main class="doc">
+    <!-- ======================= RU ======================= -->
+    <article lang="ru">
+      <h1>Конфиденциальность</h1>
+      <p class="updated">Обновлено 3 декабря 2026</p>
+      <div class="tldr"><p>Коротко: храним только то, без чего бот не может прислать вам вакансии и ответить на
+        сообщение. Ничего не продаём, рекламы и трекеров нет. Удалить всё можно командой
+        <code>/deletedata</code> в боте.</p></div>
+
+      <h2>Кто мы</h2>
+      <p>Kvak — бесплатный сервис: Telegram-бот <a href="https://t.me/kvakcyprusbot">@kvakcyprusbot</a> и сайт
+        <a href="/">kvak.me</a>. Его делает и поддерживает один человек, автор проекта; он же отвечает за ваши данные.
+        Связаться: команда <code>/feedback</code> в боте.</p>
+
+      <h2>Что храним, когда вы пользуетесь ботом</h2>
+      <ul>
+        <li><b>Подписка</b> (после <code>/start</code>): chat id, тип чата, имя или название группы, username,
+          язык приложения Telegram, даты подписки и отписки.</li>
+        <li><b>Журнал рассылки:</b> какой дайджест уже отправлен в какой чат, чтобы не прислать его дважды.</li>
+        <li><b>Сообщения через <code>/feedback</code>:</b> текст, chat id, ваш user id, имя, username, язык, время
+          и наш ответ. Копия сообщения приходит администратору в Telegram, чтобы на него можно было ответить.</li>
+        <li><b>Поисковые запросы</b> (<code>/search</code> или просто текст боту) не сохраняются в базе. Текст
+          запроса попадает в технический журнал сервера без указания, кто его отправил.</li>
+      </ul>
+      <p>Номер телефона, контакты, переписку в других чатах и вашу геопозицию бот не видит и не получает.</p>
+
+      <h2>Сайт и ссылки на вакансии</h2>
+      <ul>
+        <li>На сайте нет cookie, аналитики, рекламы и пикселей. Выбор языка RU/EN сохраняется только в вашем
+          браузере (<code>localStorage</code>).</li>
+        <li>Главная страница загружает шрифты с Google Fonts, поэтому Google видит ваш IP-адрес, как при открытии
+          любой страницы со шрифтами Google.</li>
+        <li>Ссылки на вакансии в боте и на сайте ведут через <code>kvak.me/j/…</code>. Мы считаем только, сколько
+          раз за день открыли каждую вакансию. Кто именно её открыл, не записываем: ни IP-адреса, ни cookie, ни
+          идентификатора.</li>
+        <li>Журналы доступа к сайту мы не включали.</li>
+      </ul>
+
+      <h2>Зачем</h2>
+      <ul>
+        <li>Присылать рассылку на вашем языке и не повторяться. Основание: вы сами подписались, это нужно, чтобы
+          выполнить вашу просьбу (ст. 6(1)(b) GDPR).</li>
+        <li>Отвечать на ваши сообщения в <code>/feedback</code>. Основание то же.</li>
+        <li>Считать общую статистику: сколько подписчиков, какие вакансии интересны. Только в обезличенном
+          виде, это наш законный интерес — понимать, работает ли сервис (ст. 6(1)(f) GDPR).</li>
+      </ul>
+
+      <h2>Кто ещё видит данные</h2>
+      <p>Мы никому не продаём и не передаём ваши данные. Сервис работает на чужой инфраструктуре:</p>
+      <ul>
+        <li><b>Telegram</b> доставляет сообщения между вами и ботом. Для этого действует
+          <a href="https://telegram.org/privacy">политика Telegram</a>.</li>
+        <li><b>Amazon Web Services</b> — сервер, база данных и резервные копии в регионе Стокгольм (ЕС). Сайт
+          раздаётся через CloudFront.</li>
+      </ul>
+
+      <h2>Сколько храним</h2>
+      <ul>
+        <li>Подписку — пока вы не удалите данные. После <code>/stop</code> запись остаётся с пометкой «отписан»,
+          чтобы <code>/start</code> работал как раньше. Совсем удалить её можно командой <code>/deletedata</code>.
+          Если вы заблокируете бота, мы просто перестанем присылать рассылку.</li>
+        <li>Сообщения <code>/feedback</code> — пока вы их не удалите.</li>
+        <li>Резервные копии базы — 30 дней, потом удаляются автоматически.</li>
+        <li>Технические журналы сервера занимают несколько мегабайт, старые записи в них постоянно перезаписываются.</li>
+      </ul>
+
+      <h2>Ваши права</h2>
+      <p>Вы можете узнать, какие данные о вас есть, исправить их, удалить или возразить против обработки.</p>
+      <ul>
+        <li><b>Удалить всё сразу:</b> <code>/deletedata</code> в боте. Удалятся подписка, журнал рассылки и все
+          ваши сообщения <code>/feedback</code> вместе с копиями у администратора. В группе удаляется подписка
+          группы и ваши собственные сообщения.</li>
+        <li><b>Всё остальное:</b> напишите через <code>/feedback</code>, ответим в течение 30 дней.</li>
+        <li>Если считаете, что мы нарушаем ваши права, можно пожаловаться в надзорный орган. На Кипре это
+          <a href="https://www.dataprotection.gov.cy">Комиссар по защите персональных данных</a>.</li>
+      </ul>
+
+      <h2>Изменения</h2>
+      <p>Если политика изменится, обновим эту страницу и дату вверху. О существенных изменениях напишем в бот.</p>
+    </article>
+
+    <!-- ======================= EN ======================= -->
+    <article lang="en">
+      <h1>Privacy</h1>
+      <p class="updated">Updated 3 December 2026</p>
+      <div class="tldr"><p>In short: we keep only what the bot needs to send you jobs and to answer your messages.
+        Nothing is sold, there are no ads and no trackers. Send <code>/deletedata</code> to the bot to delete
+        everything.</p></div>
+
+      <h2>Who we are</h2>
+      <p>Kvak is a free service: the Telegram bot <a href="https://t.me/kvakcyprusbot">@kvakcyprusbot</a> and the
+        website <a href="/">kvak.me</a>. It is built and run by one person, the author of the project, who is also
+        responsible for your data. To get in touch, send <code>/feedback</code> to the bot.</p>
+
+      <h2>What we keep when you use the bot</h2>
+      <ul>
+        <li><b>Your subscription</b> (after <code>/start</code>): chat id, chat type, name or group title,
+          username, Telegram app language, when you subscribed and unsubscribed.</li>
+        <li><b>A delivery log:</b> which digest has already gone to which chat, so you never get it twice.</li>
+        <li><b>Messages sent with <code>/feedback</code>:</b> the text, chat id, your user id, name, username,
+          language, time and our reply. A copy goes to the admin in Telegram so that it can be answered.</li>
+        <li><b>Search queries</b> (<code>/search</code> or plain text to the bot) are not stored in the database.
+          The query text goes to the server's technical log without who sent it.</li>
+      </ul>
+      <p>The bot does not see or receive your phone number, contacts, other chats or location.</p>
+
+      <h2>The website and job links</h2>
+      <ul>
+        <li>The website has no cookies, analytics, ads or pixels. Your RU/EN choice is saved only in your browser
+          (<code>localStorage</code>).</li>
+        <li>The home page loads its fonts from Google Fonts, so Google sees your IP address, as with any page that
+          uses Google fonts.</li>
+        <li>Job links in the bot and on the website go through <code>kvak.me/j/…</code>. We count only how many
+          times each job was opened per day. We do not record who opened it: no IP address, no cookie, no
+          identifier.</li>
+        <li>We have not turned on access logs for the website.</li>
+      </ul>
+
+      <h2>Why</h2>
+      <ul>
+        <li>To send the digest in your language without repeats. Legal basis: you subscribed yourself, and we need
+          this to do what you asked (GDPR Art. 6(1)(b)).</li>
+        <li>To answer your <code>/feedback</code> messages. Same basis.</li>
+        <li>To count overall numbers, such as how many subscribers there are and which jobs get attention. Only in
+          aggregate: our legitimate interest in knowing whether the service works (GDPR Art. 6(1)(f)).</li>
+      </ul>
+
+      <h2>Who else sees the data</h2>
+      <p>We do not sell or hand over your data to anyone. The service runs on other companies' infrastructure:</p>
+      <ul>
+        <li><b>Telegram</b> carries the messages between you and the bot, under
+          <a href="https://telegram.org/privacy">Telegram's privacy policy</a>.</li>
+        <li><b>Amazon Web Services</b> hosts the server, the database and its backups in the Stockholm region (EU).
+          The website is served through CloudFront.</li>
+      </ul>
+
+      <h2>How long we keep it</h2>
+      <ul>
+        <li>Your subscription: until you delete your data. After <code>/stop</code> the record stays, marked as
+          unsubscribed, so that <code>/start</code> works as before. <code>/deletedata</code> removes it completely.
+          If you block the bot, we simply stop sending the digest.</li>
+        <li><code>/feedback</code> messages: until you delete them.</li>
+        <li>Database backups: 30 days, then they are removed automatically.</li>
+        <li>The server's technical logs take a few megabytes; old entries are constantly overwritten.</li>
+      </ul>
+
+      <h2>Your rights</h2>
+      <p>You can ask what data we have about you, correct it, delete it or object to its use.</p>
+      <ul>
+        <li><b>Delete everything at once:</b> send <code>/deletedata</code> to the bot. It removes your
+          subscription, the delivery log and all your <code>/feedback</code> messages together with the admin's
+          copies. In a group it removes the group's subscription and your own messages.</li>
+        <li><b>Anything else:</b> write via <code>/feedback</code>, we answer within 30 days.</li>
+        <li>If you believe we are breaking your rights, you can complain to the supervisory authority. In Cyprus
+          it is the <a href="https://www.dataprotection.gov.cy">Commissioner for Personal Data Protection</a>.</li>
+      </ul>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, we will update this page and the date at the top. We will announce significant
+        changes in the bot.</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <a href="/">kvak.me</a>
+    <span>ribbit! new jobs on the pond</span>
+  </footer>
+
+  <script>
+    document.querySelectorAll(".lang-switch button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.lang === document.documentElement.lang));
+      b.addEventListener("click", function () {
+        try { localStorage.setItem("kvak-lang", b.dataset.lang); } catch (e) {}
+        document.documentElement.lang = b.dataset.lang;
+        document.querySelectorAll(".lang-switch button").forEach(function (x) {
+          x.setAttribute("aria-pressed", String(x === b));
+        });
+      });
+    });
+  </script>
+</body>
+</html>

@@ -76,6 +76,7 @@ const EN = {
   "companies.sub": "Click a column header to sort",
   "latest.title": "Fresh catch",
   "latest.sub": "The latest new jobs",
+  "footer.privacy": "Privacy",
   "final.title": "Stop refreshing LinkedIn.",
   "final.text": "Let the frog watch the pond while you get on with your day.",
   "final.cta": "🐸 Subscribe in Telegram",
