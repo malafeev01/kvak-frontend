@@ -277,7 +277,7 @@ function renderTech(tech) {
     </span>`).join("");
   $$(".chip", box).forEach((c, i) => bindTip(c,
     `<div class="tt-title">${esc(tech[i].name)}</div><div class="tt-row">в <b>${fmt.format(tech[i].count)}</b>&nbsp;${vacancies(tech[i].count)} (${tech[i].share.toLocaleString("ru-RU")}%)</div>
-     <div class="tt-title" style="margin-top:4px">Напиши боту «${esc(tech[i].name.split(" ")[0].toLowerCase())}»</div>`));
+     <div class="tt-title" style="margin-top:4px">В боте: /search ${esc(tech[i].name.split(" ")[0].toLowerCase())}</div>`));
 }
 
 function renderCompanies(rows) {
@@ -357,7 +357,12 @@ function renderStats(s) {
   renderDaily(s.daily);
   renderHeatmap(s.heatmap);
   renderLifetime(s.lifetime);
-  renderBars("#roles", s.roles, { limit: 10 });
+  // "other" is not a direction: keep it out of the ranking and mention it under the chart
+  const other = s.roles.find((r) => r.key === "other");
+  renderBars("#roles", s.roles.filter((r) => r.key !== "other"), { limit: 10 });
+  const foot = $("#roles-other");
+  foot.hidden = !other;
+  if (other) foot.textContent = `Ещё ${fmt.format(other.count)} ${vacancies(other.count)} (${Math.round(other.share)}%) ${plural(other.count, "не относится", "не относятся", "не относятся")} ни к одному из направлений`;
   renderTech(s.tech);
   renderBars("#seniority", s.seniority);
   renderBars("#modes", s.work_modes);

@@ -425,14 +425,14 @@
    "share": 6.2
   },
   {
-   "key": "dev",
-   "label": "Разработка (другое)",
-   "count": 16,
-   "share": 5.9
-  },
-  {
    "key": "mobile",
    "label": "Mobile",
+   "count": 14,
+   "share": 5.1
+  },
+  {
+   "key": "dev",
+   "label": "Разработка без стека",
    "count": 14,
    "share": 5.1
   },
@@ -474,7 +474,7 @@
   },
   {
    "key": "marketing",
-   "label": "Маркетинг",
+   "label": "Маркетинг и контент",
    "count": 5,
    "share": 1.8
   },
@@ -495,6 +495,12 @@
    "label": "Безопасность",
    "count": 4,
    "share": 1.5
+  },
+  {
+   "key": "leadership",
+   "label": "Руководство",
+   "count": 2,
+   "share": 0.7
   }
  ],
  "seniority": [

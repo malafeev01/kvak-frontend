@@ -51,8 +51,7 @@
         </div>
         <ul class="hero-facts">
           <li><b>/start</b> — и дайджест приходит сам</li>
-          <li>Пиши <b>python limassol</b> — бот найдёт</li>
-          <li>Бесплатно, отписка — <b>/stop</b></li>
+          <li><b>/search python limassol</b> — бот найдёт</li>
         </ul>
       </div>
 
@@ -99,7 +98,7 @@
         <li>
           <span class="step-num">3</span>
           <h3>Квакает в Telegram</h3>
-          <p>После каждого обхода приходит дайджест новых вакансий со ссылками. А в любой момент можно просто написать боту, что ищешь.</p>
+          <p>После каждого обхода приходит дайджест новых вакансий со ссылками. А в любой момент можно поискать сам: <b>/search devops</b>.</p>
         </li>
       </ol>
     </section>
@@ -151,6 +150,7 @@
           <article class="card">
             <header class="card-head"><div><h3>Кого ищут</h3><p class="card-sub">Открытые вакансии по направлению</p></div></header>
             <div class="bars" id="roles"></div>
+            <p class="card-foot" id="roles-other" hidden></p>
           </article>
           <article class="card">
             <header class="card-head"><div><h3>Стек, который упоминают</h3><p class="card-sub">Доля открытых вакансий, где встречается технология</p></div></header>
