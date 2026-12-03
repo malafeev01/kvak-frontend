@@ -9,7 +9,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 aws s3 sync . "s3://${SITE_BUCKET}/" --delete --only-show-errors \
-  --exclude "*" --include "index.html" --include "styles.css" --include "app.js" --include "config.js" \
+  --exclude "*" --include "index.html" --include "styles.css" --include "app.js" --include "i18n.js" --include "config.js" \
   --include "data/*" --cache-control "public, max-age=300"
 aws cloudfront create-invalidation --distribution-id "$DISTRIBUTION_ID" --paths "/" "/index.html" "/*.js" "/*.css" \
   --query Invalidation.Id --output text

@@ -283,3 +283,8 @@ h1 { font-size: clamp(34px, 4.6vw, 56px); font-weight: 800; }
   .bar-row .fill, .chart rect { forced-color-adjust: none; }
 }
 .card-foot { margin: 14px 0 0; color: var(--text-3); font-size: 13px; }
+.i18n-pending body { visibility: hidden; }
+.lang-switch { display: inline-flex; border: 1px solid var(--line-strong); border-radius: 999px; padding: 2px; }
+.lang-switch button { background: none; border: 0; color: var(--text-3); font: 600 12px var(--font); padding: 5px 9px; border-radius: 999px; cursor: pointer; }
+.lang-switch button[aria-pressed="true"] { background: rgba(139, 225, 91, .14); color: var(--brand); }
+.lang-switch button:hover { color: var(--text); }
