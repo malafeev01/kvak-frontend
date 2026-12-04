@@ -23,8 +23,12 @@ $$(".lang-switch button").forEach((b) => {
 
 /* ---------------- Telegram links ---------------- */
 const bot = (cfg.botUsername || "").replace(/^@/, "");
+// ?start=<tag> tells the bot where a subscriber came from (shown in /stats): "site", or "site-<from>" for a page
+// opened as kvak.me/?from=threads. Telegram allows A-Z a-z 0-9 _ - and 64 characters.
+const from = (new URLSearchParams(location.search).get("from") || "").toLowerCase().replace(/[^a-z0-9_-]/g, "");
+const startTag = (from ? `site-${from}` : "site").slice(0, 64);
 $$(".js-bot-link").forEach((a) => {
-  a.href = `https://t.me/${bot}`;
+  a.href = `https://t.me/${bot}?start=${startTag}`;
   a.target = "_blank";
   a.rel = "noopener";
 });

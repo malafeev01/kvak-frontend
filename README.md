@@ -7,6 +7,9 @@ A static site with no build step and no dependencies: `index.html`, `styles.css`
 
 - `privacy.html`: the privacy policy, Russian and English on one page (no JS modules). It is served at
   `kvak.me/privacy`: `deploy.sh` uploads it under the key `privacy`. Locally open `/privacy.html`.
+- `404.html`: CloudFront shows it (status 404) for any missing path (`custom_error_response` in `kvak/infra/site.tf`).
+- The bot buttons link to `t.me/kvakcyprusbot?start=site`, or `?start=site-<from>` when the page was opened as
+  `kvak.me/?from=<from>` (e.g. `?from=threads` in a post): the bot's `/stats` shows subscribers per tag.
 - `og.png`: the 1200×630 link preview (Telegram, Threads, LinkedIn…); `favicon.svg`: the frog.
 - `brand/`: the frog (`frog.svg`), the bot avatar (`avatar.png`, 640×640, set in @BotFather → /setuserpic) and the
   pages they are rendered from. Not deployed. To re-render after a change:
